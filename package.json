@@ -1,0 +1,19 @@
+{
+  "name": "unitprice-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare package sizes by unit price from the command line.",
+  "author": "hedonp2002",
+  "license": "MIT",
+  "bin": {
+    "unitprice": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/parse.ts && node --experimental-strip-types --check src/compare.ts"
+  }
+}
